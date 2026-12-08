@@ -37,7 +37,7 @@
     "markdown-it-attrs": "^5.0.1",
     "outdent": "^0.8.0",
     "prettier": "^3.10.1",
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   },
   "browserslist": {
     "production": [
